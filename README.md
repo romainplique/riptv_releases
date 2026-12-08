@@ -119,6 +119,9 @@ même écran). Cet écran ne réapparaît qu'en cas de changement important des 
 
 Ensuite, renseignez les identifiants fournis par votre fournisseur IPTV :
 
+- **Nom de l'abonnement (facultatif)** : le nom sous lequel il apparaît dans la liste de vos
+  abonnements (ex. « Salon ») ; laissé vide, l'adresse du serveur est utilisée. Il reste
+  modifiable ensuite ;
 - **Login** et **Mot de passe** de votre abonnement ;
 - **Serveur** : l'adresse du serveur Xtream (ex. `http://exemple.com:8080`).
 
