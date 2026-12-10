@@ -108,6 +108,11 @@ télécharge puis l'installe, sans perdre vos données :
 - **Windows** : l'installation se fait toute seule (Windows demande l'autorisation
   administrateur), puis l'application redémarre.
 
+Si la mise à jour échoue, la cause est indiquée (connexion interrompue, espace de stockage
+insuffisant, fichier endommagé...) avec un détail technique à joindre à un signalement de bug.
+Sur Android, il faut environ deux fois la taille de l'application en espace libre pendant
+l'installation ; à défaut, installez la nouvelle version depuis la page des releases.
+
 Vous pouvez aussi refaire l'installation ci-dessus avec la nouvelle version : elle s'installe
 par-dessus l'ancienne, sans perdre vos données.
 
