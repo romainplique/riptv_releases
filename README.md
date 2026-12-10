@@ -548,6 +548,7 @@ La touche retour remonte au dossier parent, puis aux emplacements.
 | | Supprimer le compte | Supprimer définitivement le compte de synchronisation, ses profils et leurs données (mot de passe demandé), en gardant ou non les données sur l'appareil |
 | Informations | Conditions d'utilisation | Conditions d'utilisation de l'application (elle ne fournit aucune chaîne ni aucun contenu) |
 | | Politique de confidentialité | Données enregistrées par l'application, durée de conservation et vos droits (connexion Internet nécessaire à la première consultation) |
+| | Signaler un bug ou proposer une idée | Envoyer un message au développeur, avec ou sans compte : type (**Bug**, **Idée** ou **Autre**), message et, si vous souhaitez une réponse, votre adresse e-mail (pré-remplie avec celle du compte de synchronisation). La version de l'application, le type d'appareil, son système et la langue sont joints pour aider à corriger ; n'indiquez jamais vos identifiants IPTV |
 | | Soutenir le projet | Faire un don, libre et sans contrepartie : page de dons et QR code à scanner avec votre téléphone (version GitHub sur Android/Android TV, Linux et Windows ; absent des versions Google Play et App Store) |
 | | Rechercher des mises à jour | Vérifie si une nouvelle version est disponible, puis la télécharge et l'installe (version GitHub sur Android/Android TV, Linux et Windows). L'application le vérifie aussi toute seule à chaque lancement et vous propose la mise à jour |
 | | À propos | Logo, version installée, auteur, contact, soutien au projet et licences open source |
@@ -600,6 +601,11 @@ souscrit auprès d'un fournisseur et dont vous saisissez vous-même les identifi
 
 **Quelle version de l'application est installée ?**
 **Paramètres → À propos** affiche la version installée.
+
+**Comment signaler un bug ou proposer une idée ?**
+**Paramètres → Signaler un bug ou proposer une idée** (rubrique Informations) : choisissez le
+type, décrivez le problème (ce que vous faisiez, ce qui s'est passé) ou votre idée, et indiquez
+votre adresse e-mail si vous souhaitez une réponse. Aucun compte n'est nécessaire.
 
 **Une chaîne ou un film n'affiche pas d'image.**
 Essayez la [lecture dans une application externe](#lecture-dans-une-application-externe).
