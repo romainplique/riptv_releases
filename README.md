@@ -2,7 +2,7 @@
 
 RIP⚡TV permet de regarder la TV en direct, des films et des séries à partir d'un abonnement
 IPTV compatible **Xtream Codes**, sur téléphone et tablette Android, **Android TV / Fire TV**
-(à la télécommande), **Linux** et **Windows**. Gratuit, sans publicité ni fonctionnalité
+(à la télécommande), **Linux**, **Windows**, **macOS** et **iPhone / iPad**. Gratuit, sans publicité ni fonctionnalité
 payante.
 
 > ⚠️ **RIP⚡TV ne fournit aucun contenu** : aucune chaîne, aucun film ni aucune série n'est
@@ -95,6 +95,33 @@ et lancez-le. L'installateur n'est pas signé : Windows SmartScreen affiche un a
 (« Informations complémentaires » → « Exécuter quand même »). RIP⚡TV s'installe ensuite dans
 le menu Démarrer (raccourci sur le bureau en option).
 
+### macOS
+
+Téléchargez
+[riptv-macos-universal.dmg](https://github.com/romainplique/riptv_releases/releases/latest/download/riptv-macos-universal.dmg)
+(Mac Apple Silicon et Intel, macOS 12 ou plus récent), ouvrez-le et glissez **riptv** dans
+**Applications**. L'application n'est pas signée par Apple : au premier lancement, macOS refuse
+de l'ouvrir. Allez dans **Réglages Système → Confidentialité et sécurité**, cliquez sur
+**Ouvrir quand même** en face de riptv, puis confirmez (mot de passe du Mac). Les lancements
+suivants se font normalement.
+
+### iPhone et iPad
+
+Apple n'autorise l'installation hors App Store qu'avec une application re-signée par
+l'utilisateur. Il faut un ordinateur (Windows ou Mac) et un identifiant Apple (gratuit) :
+
+1. Téléchargez
+   [riptv-ios.ipa](https://github.com/romainplique/riptv_releases/releases/latest/download/riptv-ios.ipa)
+   sur l'ordinateur (iOS 15 ou plus récent).
+2. Installez [Sideloadly](https://sideloadly.io) ou [AltStore](https://altstore.io), branchez
+   l'iPhone ou l'iPad, puis installez le fichier `.ipa` avec votre identifiant Apple.
+3. Sur l'appareil : **Réglages → Général → VPN et gestion de l'appareil** → faites confiance à
+   votre identifiant Apple. Si iOS le demande, activez le **Mode développeur** (Réglages →
+   Confidentialité et sécurité), puis redémarrez.
+
+Avec un identifiant Apple gratuit, l'application expire au bout de **7 jours** : réinstallez-la
+(ou laissez AltStore la rafraîchir), sans perte de données.
+
 ## Mises à jour
 
 À chaque lancement, l'application vérifie si une nouvelle version est disponible et vous
@@ -112,6 +139,9 @@ Si la mise à jour échoue, la cause est indiquée (connexion interrompue, espac
 insuffisant, fichier endommagé...) avec un détail technique à joindre à un signalement de bug.
 Sur Android, il faut environ deux fois la taille de l'application en espace libre pendant
 l'installation ; à défaut, installez la nouvelle version depuis la page des releases.
+
+Sur **macOS, iPhone et iPad**, pas de mise à jour automatique : installez la nouvelle version
+comme la première fois (sur Mac, elle remplace l'ancienne dans Applications).
 
 Vous pouvez aussi refaire l'installation ci-dessus avec la nouvelle version : elle s'installe
 par-dessus l'ancienne, sans perdre vos données.
@@ -414,7 +444,7 @@ après quelques secondes. Votre progression est enregistrée automatiquement : u
 
 Si un flux ne s'affiche pas correctement dans le lecteur intégré (ex. certains flux 4K sur
 Android TV), vous pouvez le lire avec une autre application installée : n'importe quel lecteur
-vidéo sur Android (VLC…), **VLC, mpv, mpv.net,
+vidéo sur Android (VLC…), **VLC, Infuse ou nPlayer** sur iPhone et iPad, **VLC, mpv, mpv.net,
 MPC-HC, MPC-BE, PotPlayer ou SMPlayer** sur Windows, **VLC, mpv, Celluloid, SMPlayer ou
 Haruna** sur Linux (y compris installés en Flatpak). Sur ordinateur, **Choisir un programme…**
 permet aussi d'utiliser n'importe quel autre lecteur, en désignant son programme :
@@ -427,6 +457,9 @@ permet aussi d'utiliser n'importe quel autre lecteur, en désignant son programm
   application externe** ;
 - **depuis Reprendre un film, Continuer une série, l'Historique ou les Favoris** : appui long,
   puis **Ouvrir dans un lecteur externe**.
+
+Sur iPhone et iPad, seul le média demandé est envoyé à l'application externe : ni reprise à
+l'endroit atteint, ni enchaînement des épisodes suivants (iOS ne le permet pas).
 
 L'application utilisée se choisit dans **Paramètres → Lecteur externe** :
 
@@ -504,6 +537,9 @@ s'affiche : un téléchargement enregistre sur l'appareil un contenu fourni par 
 fournisseur, et c'est à vous de vérifier que votre abonnement et la loi de votre pays vous y
 autorisent. Choisissez **J'ai compris** pour continuer ; il ne sera plus affiché ensuite.
 
+Sur iPhone et iPad, les fichiers sont enregistrés dans le dossier **Downloads** de
+l'application, visible dans l'app **Fichiers** (Sur mon iPhone › riptv).
+
 Pour supprimer un téléchargement, utilisez l'icône corbeille de sa ligne. Si le fichier est
 encore présent sur l'appareil, l'application propose **Supprimer le fichier** (le retire aussi
 de l'appareil) ou **Retirer de la liste uniquement** (le fichier est conservé).
@@ -537,7 +573,7 @@ La touche retour remonte au dossier parent, puis aux emplacements.
 |---|---|---|
 | Apparence | Thème | Thème clair ou sombre |
 | | Langue | Français ou anglais (langue de l'appareil par défaut) |
-| | Lecteur externe | Application utilisée pour la lecture externe (Android, Windows et Linux) |
+| | Lecteur externe | Application utilisée pour la lecture externe (Android, iPhone, iPad, Windows et Linux) |
 | Lecture | Bouton « Épisode suivant » | Minutes avant la fin d'un épisode à partir desquelles le bouton apparaît (1, 2, 3 ou 5 min avant la fin), ou Désactivé |
 | | Rappels de programmes | Liste des rappels programmés depuis le guide TV, par jour ; OK sur un rappel pour l'annuler |
 | Abonnements IPTV | Changer d'abonnement | Passer à un autre abonnement enregistré, ou en ajouter un |
@@ -687,12 +723,13 @@ développement par un don libre, sans contrepartie : https://ko-fi.com/romainpli
 
 ## Bibliothèques tierces (LGPL)
 
-Les versions Android et Windows embarquent **libmpv** et **FFmpeg**, sous licence LGPL, dans
+Les versions Android, Windows, macOS et iOS embarquent **libmpv** et **FFmpeg**, sous licence LGPL, dans
 les versions compilées par le projet [media_kit](https://github.com/media-kit/media-kit).
 Leur code source et leurs scripts de compilation sont disponibles ici :
 
 - Android : [media-kit/libmpv-android-video-build](https://github.com/media-kit/libmpv-android-video-build) (version `v1.1.7`)
 - Windows : [media-kit/libmpv-win32-video-build](https://github.com/media-kit/libmpv-win32-video-build) (version `2023-09-24`)
+- macOS et iOS : [media-kit/libmpv-darwin-build](https://github.com/media-kit/libmpv-darwin-build) (version `v0.6.0`)
 
 La version Linux utilise la libmpv installée par votre distribution. Les licences complètes
 sont consultables dans l'application : **Paramètres → À propos → Licences open source**.
