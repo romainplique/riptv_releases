@@ -410,8 +410,8 @@ une application externe**.
 - **Paramètres du lecteur** (icône en haut à droite) : choix de la piste **audio**, de la piste
   **vidéo** et des **sous-titres** — chaque piste est présentée par sa langue en toutes lettres
   (ex. « Français · VFF », « Anglais ») suivie de son format et de ses canaux ; en
-  **Automatique**, la piste réellement utilisée est indiquée (« En cours : ... ») —, puis les
-  options suivantes :
+  **Automatique**, la piste réellement utilisée est indiquée (« En cours : ... ») ; par défaut,
+  **Aucun sous-titre** est sélectionné —, puis les options suivantes :
   - **Image** : **Format d'image** (Ajusté au mieux, Ajusté à l'écran (zoom), Étiré, 16:9,
     4:3, 21:9) et **Désentrelacement** (Automatique (images entrelacées), Toujours, Désactivé)
     — le mode automatique supprime les stries des chaînes TV diffusées en entrelacé.
