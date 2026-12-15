@@ -235,6 +235,8 @@ En haut de la liste :
   rappel (une cloche s'affiche alors sur sa case ; **Annuler le rappel** le supprime). Une
   minute avant le début, une fenêtre **Rappel de programme** s'affiche par-dessus l'écran en
   cours, même pendant un film : **Regarder** bascule directement sur la chaîne en direct,
+  **Me le rappeler dans 5 minutes** reporte le rappel (pratique pour finir ce que vous
+  regardez : la fenêtre revient 5 minutes plus tard tant que le programme est à l'antenne),
   **Fermer** ignore le rappel. Un rappel manqué parce que l'application était fermée est
   présenté à l'ouverture tant que le programme est encore à l'antenne. Sur téléphone et
   tablette, une **notification** prévient en plus, même application fermée (l'autorisation
