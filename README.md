@@ -227,7 +227,14 @@ En haut de la liste :
   guide, OK (ou un appui long / la touche Info) sur un programme affiche son résumé et,
   selon le cas, **Regarder le direct**, **Regarder depuis le début** (programme en cours) ou
   **Revoir** (programme passé). Ces deux dernières options ne sont proposées que si votre
-  fournisseur enregistre la chaîne (replay / catch-up). Les programmes de toutes les chaînes
+  fournisseur enregistre la chaîne (replay / catch-up). Si la lecture d'un programme revu
+  s'interrompt (problème de chargement), elle reprend automatiquement à l'endroit où elle
+  s'est arrêtée (message **Problème de chargement, reprise à la même position...**). À la
+  fin d'un programme revu, la lecture continue sur les programmes suivants de la chaîne,
+  jusqu'à rattraper le direct. Pendant la relecture, le bouton **Programmes** du lecteur
+  (à côté de **Retour au direct**) liste ces programmes, du premier revu jusqu'à celui
+  **En cours** : OK sur l'un d'eux le revoit depuis son début, **Retour au direct** en bas de
+  la liste reprend le direct. Les programmes de toutes les chaînes
   sont téléchargés en une fois et gardés quelques heures sur l'appareil : la toute première
   ouverture du guide peut prendre une à deux minutes, les suivantes sont immédiates. Les
   chaînes absentes de ce programme complet sont complétées une à une, plus lentement.
