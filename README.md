@@ -567,7 +567,7 @@ La touche retour remonte au dossier parent, puis aux emplacements.
 | Abonnements IPTV | Abonnement au démarrage | **Toujours utiliser le dernier abonnement** (connexion directe au lancement) ou **Me demander à chaque lancement** (écran de choix des abonnements) |
 | Abonnements IPTV | URL de contrôle du serveur | Adresse consultée avant chaque connexion à cet abonnement pour mettre à jour automatiquement l'adresse du serveur si votre fournisseur en change |
 | Abonnements IPTV | Supprimer l'abonnement | Retirer l'abonnement connecté de l'appareil (identifiants et données gardées en cache) |
-| Synchronisation | Compte de synchronisation | Connexion / création du compte de synchronisation |
+| Synchronisation | Compte de synchronisation | Connexion / création du compte de synchronisation, **Mot de passe oublié ?** |
 | | Profils | Choisir, créer, modifier ou supprimer un profil |
 | | Synchroniser maintenant | Forcer la synchronisation du profil actif |
 | | Modifier le mot de passe | Mot de passe du compte de synchronisation |
@@ -601,6 +601,15 @@ IPTV), ces données sont partagées entre tous vos appareils, comme sur Netflix 
 Le mot de passe du compte doit contenir **au moins 8 caractères**. **Modifier le mot de
 passe** déconnecte le compte de vos autres appareils : reconnectez-vous-y avec le nouveau mot
 de passe.
+
+**Mot de passe oublié ?** (dans la fenêtre de connexion) : saisissez l'adresse e-mail du
+compte puis **Envoyer la demande**. Le développeur reçoit la demande et vous envoie à cette
+adresse un **mot de passe temporaire** (rien n'est envoyé automatiquement : comptez quelques
+heures, voire un jour). Connectez-vous avec : la fenêtre **Choisissez un mot de passe**
+s'affiche aussitôt, choisissez votre nouveau mot de passe puis **Enregistrer** (ou **Déconnexion**). Le mot de
+passe temporaire expire au bout de 7 jours s'il n'est pas utilisé ; une fois expiré, faites
+une nouvelle demande. Vos profils et vos données sont conservés ; la réinitialisation
+déconnecte le compte de vos appareils.
 
 **Paramètres → Exporter mes données** (rubrique RGPD) enregistre une copie de toutes les données
 de votre compte conservées sur le serveur (compte, connexions, profils, favoris, historique,
