@@ -108,12 +108,15 @@ suivants se font normalement.
 ## Mises à jour
 
 À chaque lancement, l'application vérifie si une nouvelle version est disponible et vous
-propose **Mettre à jour** (aussi dans **Paramètres → Rechercher des mises à jour**). Elle la
+propose **Mettre à jour** (aussi dans **Paramètres → Rechercher des mises à jour**). Dépliez
+**Nouveautés de cette version** pour voir un court résumé des modifications (celui de toutes
+les versions publiées : **Paramètres → Historique des versions**). Elle la
 télécharge puis l'installe, sans perdre vos données :
 
 - **Android / Android TV** : la première fois, Android demande d'autoriser RIPTV à installer
   des applications inconnues (activez-la puis revenez dans l'application et appuyez sur
-  **Réessayer**), puis de confirmer l'installation ;
+  **Réessayer**), puis de confirmer l'installation ; l'application redémarre ensuite
+  d'elle-même ;
 - **Linux (AppImage)** : le fichier est remplacé et l'application redémarre ;
 - **Windows** : l'installation se fait toute seule (Windows demande l'autorisation
   administrateur), puis l'application redémarre.
@@ -578,6 +581,7 @@ La touche retour remonte au dossier parent, puis aux emplacements.
 | | Signaler un bug ou proposer une idée | Envoyer un message au développeur, avec ou sans compte : type (**Bug**, **Idée** ou **Autre**), message et, si vous souhaitez une réponse, votre adresse e-mail (pré-remplie avec celle du compte de synchronisation). La version de l'application, le type d'appareil, son système et la langue sont joints pour aider à corriger ; n'indiquez jamais vos identifiants IPTV |
 | | Soutenir le projet | Faire un don, libre et sans contrepartie : page de dons et QR code à scanner avec votre téléphone (version GitHub sur Android/Android TV, Linux et Windows ; absent des versions Google Play et App Store) |
 | | Rechercher des mises à jour | Vérifie si une nouvelle version est disponible, puis la télécharge et l'installe (version GitHub sur Android/Android TV, Linux et Windows). L'application le vérifie aussi toute seule à chaque lancement et vous propose la mise à jour |
+| | Historique des versions | Liste de toutes les versions publiées, avec pour chacune un court résumé des nouveautés et corrections ; la version installée est signalée (Android/Android TV, Linux et Windows) |
 | | À propos | Logo, version installée, auteur, contact, soutien au projet et licences open source |
 
 ## Compte de synchronisation et profils
