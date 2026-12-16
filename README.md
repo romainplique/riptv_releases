@@ -1,11 +1,11 @@
-# RIP⚡TV
+# RIPTV
 
-RIP⚡TV permet de regarder la TV en direct, des films et des séries à partir d'un abonnement
+RIPTV permet de regarder la TV en direct, des films et des séries à partir d'un abonnement
 IPTV compatible **Xtream Codes**, sur téléphone et tablette Android, **Android TV / Fire TV**
 (à la télécommande), **Linux**, **Windows** et **macOS**. Gratuit, sans publicité ni fonctionnalité
 payante.
 
-> ⚠️ **RIP⚡TV ne fournit aucun contenu** : aucune chaîne, aucun film ni aucune série n'est
+> ⚠️ **RIPTV ne fournit aucun contenu** : aucune chaîne, aucun film ni aucune série n'est
 > inclus ou vendu. Vous devez disposer de votre propre abonnement, souscrit légalement auprès
 > d'un fournisseur autorisé dans votre pays (voir **Paramètres → Conditions d'utilisation**).
 
@@ -51,7 +51,7 @@ restent disponibles dans [Releases](https://github.com/romainplique/riptv_releas
    https://github.com/romainplique/riptv_releases/releases/latest/download/riptv.apk
    ```
 
-4. Une fois le téléchargement terminé, appuyez sur **Installer**, puis **Ouvrir**. RIP⚡TV
+4. Une fois le téléchargement terminé, appuyez sur **Installer**, puis **Ouvrir**. RIPTV
    apparaît ensuite dans la liste des applications de la TV. Vous pouvez supprimer le fichier
    téléchargé proposé par Downloader pour libérer de la place.
 
@@ -92,7 +92,7 @@ d'erreur. Gardez l'AppImage dans un dossier où vous pouvez écrire (par exemple
 Téléchargez
 [riptv-windows-x64-setup.exe](https://github.com/romainplique/riptv_releases/releases/latest/download/riptv-windows-x64-setup.exe)
 et lancez-le. L'installateur n'est pas signé : Windows SmartScreen affiche un avertissement
-(« Informations complémentaires » → « Exécuter quand même »). RIP⚡TV s'installe ensuite dans
+(« Informations complémentaires » → « Exécuter quand même »). RIPTV s'installe ensuite dans
 le menu Démarrer (raccourci sur le bureau en option).
 
 ### macOS
@@ -111,7 +111,7 @@ suivants se font normalement.
 propose **Mettre à jour** (aussi dans **Paramètres → Rechercher des mises à jour**). Elle la
 télécharge puis l'installe, sans perdre vos données :
 
-- **Android / Android TV** : la première fois, Android demande d'autoriser RIP⚡TV à installer
+- **Android / Android TV** : la première fois, Android demande d'autoriser RIPTV à installer
   des applications inconnues (activez-la puis revenez dans l'application et appuyez sur
   **Réessayer**), puis de confirmer l'installation ;
 - **Linux (AppImage)** : le fichier est remplacé et l'application redémarre ;
@@ -251,7 +251,7 @@ En haut de la liste :
   l'application sur la fenêtre du rappel. Sur Android, pour que la notification arrive à
   l'heure exacte, l'application demande au premier rappel l'autorisation **Alarmes et
   rappels** (fenêtre **Rappels à l'heure exacte** : **Autoriser** ouvre l'écran d'Android, où
-  il suffit d'activer RIP⚡TV). Sans elle, Android peut retarder la notification jusqu'à une
+  il suffit d'activer RIPTV). Sans elle, Android peut retarder la notification jusqu'à une
   heure ; elle peut aussi être accordée plus tard dans les paramètres du téléphone. Avec un
   [compte de synchronisation](#compte-de-synchronisation-et-profils), les rappels suivent le profil sur
   tous vos appareils ; un rappel présenté sur l'un d'eux n'est plus présenté sur les autres.
@@ -547,7 +547,7 @@ utilisé :
   **Utiliser ce dossier** puis **Autoriser** ; l'autorisation est conservée pour les
   téléchargements suivants. Si le téléviseur ne propose pas cette fenêtre, le dossier
   Téléchargements du même disque s'ouvre à la place.
-- **Dossiers de l'application** : un dossier propre à RIP⚡TV sur chaque stockage, toujours
+- **Dossiers de l'application** : un dossier propre à RIPTV sur chaque stockage, toujours
   utilisable en dernier recours. Son contenu est supprimé si l'application est désinstallée.
 - Android 10 et versions antérieures : **Autoriser l'accès** demande la permission de stockage.
 
@@ -630,7 +630,7 @@ synchronisation dans les Paramètres.
 ## Questions fréquentes
 
 **L'application fournit-elle des chaînes, des films ou des séries ?**
-Non. RIP⚡TV est uniquement un lecteur : il ne fournit, n'héberge et ne vend aucun contenu. Les
+Non. RIPTV est uniquement un lecteur : il ne fournit, n'héberge et ne vend aucun contenu. Les
 chaînes, films et séries affichés proviennent exclusivement de l'abonnement IPTV que vous avez
 souscrit auprès d'un fournisseur et dont vous saisissez vous-même les identifiants (voir
 **Paramètres → Conditions d'utilisation**).
@@ -661,7 +661,7 @@ propriétaire. Si la carte graphique est trop ancienne pour décoder ce format (
 environ), aucun lecteur ne pourra la lire de façon fluide : choisissez la version FHD/HD de la
 chaîne ou du film.
 
-**L'application externe se ferme aussitôt et je reviens sur RIP⚡TV.**
+**L'application externe se ferme aussitôt et je reviens sur RIPTV.**
 Choisissez une autre application dans **Paramètres → Lecteur externe**. Si votre abonnement
 n'autorise qu'une connexion, vérifiez qu'aucun autre appareil ne lit un flux au même moment.
 
