@@ -116,7 +116,7 @@ télécharge puis l'installe, sans perdre vos données :
 - **Android / Android TV** : la première fois, Android demande d'autoriser RIPTV à installer
   des applications inconnues (activez-la puis revenez dans l'application et appuyez sur
   **Réessayer**), puis de confirmer l'installation ; l'application redémarre ensuite
-  d'elle-même ;
+  d'elle-même jusqu'à Android 13, et doit être rouverte à partir d'Android 14 ;
 - **Linux (AppImage)** : le fichier est remplacé et l'application redémarre ;
 - **Windows** : l'installation se fait toute seule (Windows demande l'autorisation
   administrateur), puis l'application redémarre.
@@ -128,6 +128,11 @@ l'installation ; à défaut, installez la nouvelle version depuis la page des re
 
 Sur **macOS**, pas de mise à jour automatique : installez la nouvelle version
 comme la première fois (sur Mac, elle remplace l'ancienne dans Applications).
+
+> **Versions 0.0.68 et 0.0.69 sur Android 14 et plus** : la mise à jour peut se télécharger sans
+> que la demande d'installation s'affiche. Installez une fois la nouvelle version depuis le
+> navigateur ([riptv.apk](https://github.com/romainplique/riptv_releases/releases/latest/download/riptv.apk)),
+> sans désinstaller l'application ; les mises à jour suivantes se feront normalement.
 
 Vous pouvez aussi refaire l'installation ci-dessus avec la nouvelle version : elle s'installe
 par-dessus l'ancienne, sans perdre vos données.
@@ -578,7 +583,7 @@ La touche retour remonte au dossier parent, puis aux emplacements.
 | | Supprimer le compte | Supprimer définitivement le compte de synchronisation, ses profils et leurs données (mot de passe demandé), en gardant ou non les données sur l'appareil |
 | Informations | Conditions d'utilisation | Conditions d'utilisation de l'application (elle ne fournit aucune chaîne ni aucun contenu) |
 | | Politique de confidentialité | Données enregistrées par l'application, durée de conservation et vos droits (connexion Internet nécessaire à la première consultation) |
-| | Signaler un bug ou proposer une idée | Envoyer un message au développeur, avec ou sans compte : type (**Bug**, **Idée** ou **Autre**), message et, si vous souhaitez une réponse, votre adresse e-mail (pré-remplie avec celle du compte de synchronisation). La version de l'application, le type d'appareil, son système et la langue sont joints pour aider à corriger ; n'indiquez jamais vos identifiants IPTV |
+| | Signaler un bug ou proposer une idée | Envoyer un message au développeur, avec ou sans compte : type (**Bug**, **Idée** ou **Autre**), message et, si vous souhaitez une réponse, votre adresse e-mail (pré-remplie avec celle du compte de synchronisation). La version de l'application, le type d'appareil, son système et la langue sont joints pour aider à corriger ; sur Android/Android TV, si l'application s'est arrêtée brutalement, un rapport de cet arrêt est affiché et peut être joint (**Joindre le rapport du dernier arrêt inattendu**) ; n'indiquez jamais vos identifiants IPTV |
 | | Soutenir le projet | Faire un don, libre et sans contrepartie : page de dons et QR code à scanner avec votre téléphone (version GitHub sur Android/Android TV, Linux et Windows ; absent des versions Google Play et App Store) |
 | | Rechercher des mises à jour | Vérifie si une nouvelle version est disponible, puis la télécharge et l'installe (version GitHub sur Android/Android TV, Linux et Windows). L'application le vérifie aussi toute seule à chaque lancement et vous propose la mise à jour |
 | | Historique des versions | Liste de toutes les versions publiées, avec pour chacune un court résumé des nouveautés et corrections ; la version installée est signalée (Android/Android TV, Linux et Windows) |
@@ -646,6 +651,11 @@ souscrit auprès d'un fournisseur et dont vous saisissez vous-même les identifi
 **Paramètres → Signaler un bug ou proposer une idée** (rubrique Informations) : choisissez le
 type, décrivez le problème (ce que vous faisiez, ce qui s'est passé) ou votre idée, et indiquez
 votre adresse e-mail si vous souhaitez une réponse. Aucun compte n'est nécessaire.
+
+**L'application se ferme toute seule (Android/Android TV).**
+Relancez-la, puis ouvrez **Paramètres → Signaler un bug ou proposer une idée** : le rapport du
+dernier arrêt inattendu y est affiché et joint à votre message (option désactivable). Il n'est
+jamais envoyé sans votre action et ne contient ni vos identifiants IPTV ni ce que vous regardiez.
 
 **Une chaîne ou un film n'affiche pas d'image.**
 Essayez la [lecture dans une application externe](#lecture-dans-une-application-externe).
