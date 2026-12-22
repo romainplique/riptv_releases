@@ -206,9 +206,10 @@ Un tap (ou un clic) ouvre l'élément ; un **appui long** ouvre ses options.
 
 ## Accueil
 
-- **Sur TV et ordinateur** : trois grandes tuiles **TV**, **Films** et **Séries**, suivies des
-  rangées **Reprendre un film** et **Continuer une série**, l'une sous l'autre (l'écran défile
-  en descendant sur la seconde).
+- **Sur TV et ordinateur** : trois tuiles **TV**, **Films** et **Séries** (grandes sur TV,
+  plus compactes sur ordinateur), suivies des rangées **Reprendre un film** et **Continuer une
+  série**, l'une sous l'autre (l'écran défile en descendant sur la seconde). Pendant leur
+  chargement, des cartes grisées animées tiennent leur place.
 - **Sur téléphone** : une grande carte pour reprendre le dernier contenu regardé, puis les
   rangées **Reprendre un film** et **Continuer une série** et une carte qui indique la date de
   dernière mise à jour des contenus avec un bouton **Actualiser** pour recharger chaînes, films
