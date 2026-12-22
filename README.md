@@ -229,6 +229,31 @@ vous l'aviez laissée. Une rangée vide n'est pas affichée.
 3. Sélectionnez une **chaîne** pour la lire. Le programme en cours est indiqué sous chaque
    chaîne.
 
+**Chaînes favorites** : un appui long sur une chaîne (OK maintenu à la télécommande, appui
+long au tactile ou clic long) l'ajoute aux favoris, un nouvel appui long l'en retire (message
+**… ajoutée aux chaînes favorites** / **… retirée des chaînes favorites**). Sur téléphone,
+tablette et ordinateur, l'étoile à droite de chaque chaîne fait de même ; sur la TV, une étoile
+jaune signale les chaînes favorites. Dans le lecteur, le bouton étoile (**Ajouter aux chaînes
+favorites** / **Retirer des chaînes favorites**, en haut à droite) agit sur la chaîne en cours.
+Les chaînes favorites sont regroupées dans la catégorie **★ Favoris**, en tête des catégories,
+ouverte d'office à l'arrivée sur la TV. Avec un
+[compte de synchronisation](#compte-de-synchronisation-et-profils), elles suivent le profil sur
+tous vos appareils, et sont retrouvées chez un nouveau fournisseur IPTV si vous en changez.
+
+**Zapping** (télécommande ou clavier, quand le lecteur a le focus, et en plein écran) :
+
+- **CH+ / CH−** (ou **Page suivante / Page précédente** au clavier) : chaîne suivante ou
+  précédente de la catégorie affichée (y compris **Favoris**) ;
+- en **plein écran sur Android TV**, contrôles masqués : **↓** chaîne suivante, **↑** chaîne
+  précédente (OK ou ←/→ affichent les contrôles) ;
+- **chiffres** : tapez le numéro d'une chaîne, elle s'ouvre une seconde et demie après le
+  dernier chiffre (**Aucune chaîne n°…** si le numéro n'existe pas chez votre fournisseur) ;
+- **0** tapé seul, ou la touche « dernière chaîne » de la télécommande : retour à la chaîne
+  regardée juste avant.
+
+À chaque changement, le numéro et le nom de la chaîne s'affichent quelques secondes en haut à
+gauche.
+
 En haut de la liste :
 
 - la **loupe** permet de rechercher une chaîne par son nom ;
@@ -279,19 +304,19 @@ choix, au format `.ts`. Il apparaît ensuite dans la section
 [Téléchargements](#téléchargements) ; un nouvel appui pendant le téléchargement y mène
 directement. Le bouton n'est pas proposé tant que le programme n'est pas terminé.
 
-Sur Android TV, quand le guide des programmes connaît le programme en cours :
+Quand le guide des programmes connaît le programme en cours (sur toutes les plateformes) :
 
 - la **barre de progression** couvre tout le programme, de son heure de début (à gauche) à son
   heure de fin (à droite). L'**heure actuelle** est affichée au-dessus de la barre (icône
   d'horloge), ainsi que, pendant une relecture ou une recherche, l'heure d'antenne du moment
   regardé (icône ▶). La partie **grise** indique le moment du direct : impossible d'aller
   au-delà ;
-- si la chaîne dispose du replay, **reculer** dans la barre (ou avec les boutons ±30 s et les
-  touches ⏪/⏩) relance le programme à cet endroit. Pendant cette relecture, la progression
+- si la chaîne dispose du replay, **reculer** dans la barre (en la faisant glisser, ou sur
+  Android TV avec les boutons ±30 s et les touches ⏪/⏩) relance le programme à cet endroit. Pendant cette relecture, la progression
   en couleur indique le moment regardé et la partie grise le moment du direct ; revenir
   jusqu'au moment du direct reprend le direct ;
-- en **plein écran**, la chaîne et le programme en cours (horaires et titre) sont rappelés en
-  haut à gauche avec les contrôles (la chaîne seule si aucun programme n'est connu).
+- sur Android TV, en **plein écran**, la chaîne et le programme en cours (horaires et titre)
+  sont rappelés en haut à gauche avec les contrôles (la chaîne seule si aucun programme n'est connu).
 
 Le bouton **Lecture externe** (icône ↗ en haut à droite du lecteur) continue la
 lecture dans une [application externe](#lecture-dans-une-application-externe) : le direct, ou
@@ -592,14 +617,14 @@ La touche retour remonte au dossier parent, puis aux emplacements.
 
 ## Compte de synchronisation et profils
 
-Sans compte de synchronisation, vos favoris, votre historique, votre progression et vos
-rappels de programmes restent enregistrés **uniquement sur l'appareil**.
+Sans compte de synchronisation, vos favoris, vos chaînes favorites, votre historique, votre
+progression et vos rappels de programmes restent enregistrés **uniquement sur l'appareil**.
 
 Avec un compte (**Paramètres → Compte de synchronisation**, indépendant de votre abonnement
 IPTV), ces données sont partagées entre tous vos appareils, comme sur Netflix :
 
 - après la connexion, créez ou choisissez un **profil** (5 maximum par compte). Chaque profil
-  a ses propres favoris, historique, progression et rappels de programmes ;
+  a ses propres favoris, chaînes favorites, historique, progression et rappels de programmes ;
 - chaque profil a un **nom**, une **couleur** (16 au choix) et un **avatar** (une icône parmi
   32 : visage, animal, étoile, fusée, manette, pizza...), choisis à sa création et modifiables
   ensuite (crayon à côté du profil). Sur mobile, les couleurs et les avatars s'affichent l'un
@@ -698,11 +723,12 @@ reste en général possible.
 Chaque fournisseur numérote ses films et séries à sa façon. Au chargement des contenus,
 l'application retrouve automatiquement chez le nouveau fournisseur les films et séries de vos
 favoris, de votre historique et de « Reprendre » (épisodes et saisons compris), ainsi que la
-chaîne de vos rappels de programmes à venir, et un message indique combien ont été retrouvés
+chaîne de vos rappels de programmes à venir et de vos chaînes favorites, et un message indique combien ont été retrouvés
 (sauf si vous venez vous-même de changer d'abonnement). Un favori, une entrée d'historique ou un rappel
 que le nouveau fournisseur ne propose pas reste dans vos listes avec la mention
 **Indisponible chez votre fournisseur actuel** ; il redevient utilisable si vous revenez à un
-abonnement qui le propose. Un contenu que le nouveau fournisseur ne propose pas, ou qui
+abonnement qui le propose. Une chaîne favorite introuvable n'apparaît simplement plus dans la
+catégorie **Favoris**, et y revient avec un abonnement qui la propose. Un contenu que le nouveau fournisseur ne propose pas, ou qui
 porte le même titre qu'un autre contenu de la même année, reste dans vos listes tel quel :
 l'application réessaie à chaque chargement.
 
